@@ -75,3 +75,6 @@ Since the base Logistic Regression algorithm is strictly binary, we had to use "
 
 The Pipeline Automation:
 At the end of my notebook, I wrote a custom function (obesity_risk_pipeline). Instead of writing messy, repetitive code, I encapsulated encapsulated the entire workflow (loading data → scaling → encoding → splitting → training → evaluating) into a single, reusable function.
+
+
+Course Participant/Code Executor: Obinna Nwosu C, Author: Jeff Grossman, Other Contributor(s): Abhishek Gagneja, © IBM Corporation. All rights reserved.
